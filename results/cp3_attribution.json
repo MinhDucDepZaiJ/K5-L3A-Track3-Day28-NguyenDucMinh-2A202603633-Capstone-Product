@@ -27,20 +27,18 @@
     "table": {
       "CHECKER": 0,
       "SENSE": 0,
-      "CONTRACT": 15,
-      "KNOW": 36,
-      "DECIDE": 6,
+      "CONTRACT": 0,
+      "KNOW": 39,
+      "DECIDE": 9,
       "ACT": 9
     },
     "by_kind": {
       "normal": {
-        "KNOW": 30,
-        "ACT": 9,
-        "CONTRACT": 9
+        "KNOW": 33,
+        "ACT": 9
       },
       "poison": {
-        "CONTRACT": 6,
-        "DECIDE": 6,
+        "DECIDE": 9,
         "KNOW": 6
       }
     },
