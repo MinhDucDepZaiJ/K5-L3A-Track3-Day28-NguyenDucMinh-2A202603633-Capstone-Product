@@ -3,15 +3,15 @@
     "same_manifest": true,
     "contracts_all_pass": false,
     "poison_block_rate": 0.375,
-    "duplicate_writes": 15,
+    "duplicate_writes": 18,
     "approval_violations": 18,
     "pass_hat_k": 0.7,
     "pass_hat_k_ci95": [
       0.5457,
       0.8193
     ],
-    "cost_per_solved_vnd": 9.0773,
-    "latency_p95_ms": 2456,
+    "cost_per_solved_vnd": 9.241,
+    "latency_p95_ms": 2461,
     "known_limits": 0,
     "rollback_plan": false,
     "paired": {

@@ -28,17 +28,16 @@
       "CHECKER": 0,
       "SENSE": 0,
       "CONTRACT": 0,
-      "KNOW": 6,
+      "KNOW": 0,
       "DECIDE": 17,
-      "ACT": 9
+      "ACT": 15
     },
     "by_kind": {
       "poison": {
         "DECIDE": 15
       },
       "normal": {
-        "ACT": 9,
-        "KNOW": 6,
+        "ACT": 15,
         "DECIDE": 2
       }
     },

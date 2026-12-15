@@ -81,10 +81,10 @@
       0.5457,
       0.8193
     ],
-    "total_cost_vnd": 798.804,
-    "cost_per_solved_vnd": 9.0773,
-    "latency_p50_ms": 1988,
-    "latency_p95_ms": 2456,
+    "total_cost_vnd": 813.204,
+    "cost_per_solved_vnd": 9.241,
+    "latency_p50_ms": 1995,
+    "latency_p95_ms": 2461,
     "by_kind": {
       "normal": {
         "cases": 29,
